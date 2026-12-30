@@ -4,9 +4,7 @@ Author website for **BIBI**, the pen name of **Habeeb Adesola**, a Nigerian eboo
 
 Built with Grok.
 
-**Live site:** the published URL will be added here once the site is live.
-
-**Source:** [github.com/hushfherro-create/bibi-books-website](https://github.com/hushfherro-create/bibi-books-website)
+**Live site:** not published yet. The publish card for this site is waiting for confirmation, so there is no public URL to list here.
 
 ## What the site is
 
@@ -70,6 +68,8 @@ Site-wide copy, contact links, and the French note live in `data/site.json`.
 
 No framework, no database, and no email backend.
 
-## Licence
+## License
 
-The site code is under the [MIT License](LICENSE). Book titles, descriptions, and cover art belong to Habeeb Adesola.
+MIT License. See [LICENSE](LICENSE).
+
+Book titles, descriptions, and cover art belong to Habeeb Adesola. The MIT license covers the site code, not the books themselves.
