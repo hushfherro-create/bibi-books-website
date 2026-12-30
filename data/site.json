@@ -1,0 +1,32 @@
+{
+  "name": "BIBI",
+  "legalName": "Habeeb Adesola",
+  "tagline": "Honest books for real life",
+  "secondaryTagline": "Unfiltered books on life, love & work",
+  "location": "Akure, Nigeria",
+  "storeUrl": "https://selar.com/m/habeeb-adesola1",
+  "storeBio": "Honest ebooks by BIBI on love, self-worth, money, career and everyday life. Real talk from your older brother.",
+  "priceNote": "Prices below are the USD amounts shown on the public Selar store on 30 December 2026. Selar lists NGN as the store default currency, so checkout may show a local amount. Always confirm the price on Selar before you pay.",
+  "priceCheckedAt": "2026-12-30",
+  "contact": {
+    "whatsapp": "https://wa.me/2348027288912",
+    "whatsappLabel": "Message BIBI on WhatsApp",
+    "emailForm": "https://selar.com/support/habeeb-adesola1/email",
+    "twitter": "https://twitter.com/owoblow_442",
+    "twitterHandle": "@owoblow_442"
+  },
+  "affiliate": {
+    "selarAffiliatesUrl": "https://selar.com/affiliates",
+    "selarHelpUrl": "https://help.selar.com/portal/en/kb/articles/how-does-the-selar-affiliate-network-work-17-6-2024"
+  },
+  "frenchNote": {
+    "title": "Pour les lecteurs francophones",
+    "body": "AU-DELÀ DU TRAVAIL ACHARNÉ est l’édition française de Beyond Hard Work. Les autres titres de BIBI sont actuellement en anglais. Les achats se font sur Selar, avec téléchargement immédiat après paiement."
+  },
+  "todos": [
+    "TODO: Add a public email address if BIBI wants mailto contact. The Selar store currently offers WhatsApp, X, and a Selar email form, but no public inbox.",
+    "TODO: Add per-book affiliate commission rates if they are published. The public product pages did not show a commission percentage.",
+    "TODO: Add NGN prices if they should appear beside the USD amounts. The public pages fetched for this site displayed USD.",
+    "TODO: Replace the live URL in README.md after the site is published."
+  ]
+}

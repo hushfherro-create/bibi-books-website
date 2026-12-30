@@ -1,0 +1,722 @@
+{
+  "_comment": "Edit this file to add or update a book, then run npm run build. Do not invent titles, prices, covers or reviews. Copy facts from the public Selar listing.",
+  "books": [
+    {
+      "slug": "beyond-hard-work",
+      "title": "BEYOND HARD WORK",
+      "shortTitle": "Beyond Hard Work",
+      "subtitle": "The Hidden Psychology of Influence, Opportunity, Money, and Getting Ahead",
+      "language": "en",
+      "category": "work",
+      "featured": true,
+      "selarCode": "m5909160d6",
+      "selarUrl": "https://selar.com/m5909160d6",
+      "cover": "/covers/beyond-hard-work.webp",
+      "coverWidth": 900,
+      "coverHeight": 1350,
+      "priceDisplay": "$12",
+      "compareAtDisplay": "$24",
+      "format": "Instant digital PDF download",
+      "pages": 117,
+      "cardBlurb": "Hard work matters, but effort alone rarely tells the whole story.",
+      "whoItsFor": [
+        "Readers who work hard and still feel that effort alone is not explaining their results.",
+        "People who want a clearer view of influence, opportunity, money, relationships, and getting ahead."
+      ],
+      "whoItsForNote": "The Selar listing does not include a separate who-it's-for list. These lines are drawn from the product description.",
+      "body": [
+        {
+          "type": "p",
+          "text": "Hard work matters, but effort alone rarely tells the whole story. The same amount of work can lead to very different outcomes depending on the problem you choose, how clearly you communicate your value, who trusts you, and how you handle money, relationships, and power."
+        },
+        {
+          "type": "h",
+          "text": "Across 10 practical chapters and 117 pages, Beyond Hard Work breaks down"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "How to stop mistaking busyness for progress and focus on high-impact problems",
+            "Self-awareness, emotional regulation, and reading people's incentives without mind-reading",
+            "Building real trust, credibility, and reputation before asking for influence",
+            "Ethical persuasion, negotiation preparation, and communicating your value clearly",
+            "Spotting opportunities early and positioning yourself where value is recognised",
+            "Moving from earning money to making sharper financial decisions",
+            "Navigating networks, workplace hierarchies, and manipulation tactics with clear boundaries",
+            "Turning insight into daily execution with a 30-day personal advancement plan and decision journal"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Every chapter includes realistic scenarios, practical frameworks, reflection questions, and a dedicated worksheet or checklist you can use immediately."
+        },
+        {
+          "type": "p",
+          "text": "Format: Instant digital PDF download (117 pages, formatted for phone, tablet, and desktop). Author: BIBI."
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/m5909160d6",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "au-dela-du-travail-acharne",
+      "title": "AU-DELÀ DU TRAVAIL ACHARNÉ",
+      "shortTitle": "Au-delà du travail acharné",
+      "subtitle": "La psychologie cachée de l’influence, des opportunités, de l’argent et de la réussite",
+      "language": "fr",
+      "category": "work",
+      "featured": true,
+      "selarCode": "3r99mc4yfi",
+      "selarUrl": "https://selar.com/3r99mc4yfi",
+      "cover": "/covers/au-dela-du-travail-acharne.webp",
+      "coverWidth": 900,
+      "coverHeight": 1350,
+      "priceDisplay": "$12",
+      "compareAtDisplay": "$24",
+      "format": "Livre numérique PDF",
+      "pages": 130,
+      "cardBlurb": "L’édition française de Beyond Hard Work, pour les lecteurs francophones.",
+      "whoItsFor": [
+        "Vous avez l’impression de fournir beaucoup d’efforts sans obtenir les résultats espérés.",
+        "Vous souhaitez évoluer professionnellement et accéder à de meilleures opportunités.",
+        "Vous voulez mieux comprendre les relations humaines, l’influence et la négociation.",
+        "Vous cherchez à prendre de meilleures décisions concernant votre argent, votre carrière et votre avenir.",
+        "Vous souhaitez développer votre ambition avec davantage de discernement et de stratégie."
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Et si travailler plus dur n’était pas la seule réponse à votre manque de progression ?"
+        },
+        {
+          "type": "p",
+          "text": "Vous pouvez être discipliné, talentueux, ambitieux et consacrer des heures considérables à votre travail, tout en ayant le sentiment de ne pas avancer aussi vite que vous le devriez."
+        },
+        {
+          "type": "p",
+          "text": "Pourquoi certaines personnes semblent-elles accéder à de meilleures opportunités, gagner la confiance des autres, négocier de meilleures conditions et progresser plus rapidement, parfois sans travailler davantage que vous ?"
+        },
+        {
+          "type": "p",
+          "text": "La réponse ne réside pas uniquement dans l’effort. Elle se trouve aussi dans la manière dont vous réfléchissez, communiquez, prenez vos décisions, construisez vos relations et comprenez les mécanismes qui influencent la réussite."
+        },
+        {
+          "type": "h",
+          "text": "Ce que vous allez apprendre"
+        },
+        {
+          "type": "p",
+          "text": "À travers 10 chapitres pratiques et 130 pages de contenu structuré, vous découvrirez comment :"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Distinguer le travail véritablement productif de la simple agitation et concentrer vos efforts sur ce qui compte réellement.",
+            "Développer votre conscience de soi et mieux comprendre les comportements et les motivations humaines.",
+            "Construire une réputation solide et inspirer confiance avant même de rechercher de l’influence.",
+            "Maîtriser les principes de la persuasion, de la négociation et d’une communication efficace.",
+            "Identifier les opportunités que les autres ne remarquent pas et mieux vous positionner pour les saisir.",
+            "Améliorer vos décisions financières et développer une relation plus intelligente avec l’argent.",
+            "Comprendre les rapports de pouvoir, les réseaux professionnels et les dynamiques sociales.",
+            "Reconnaître les techniques de manipulation, poser des limites et éviter les décisions précipitées.",
+            "Transformer vos connaissances en habitudes concrètes grâce à un programme d’action sur 30 jours."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Chaque chapitre comprend des situations concrètes, des stratégies applicables, des questions de réflexion et des exercices pratiques. Le livre comprend aussi des outils pour évaluer vos décisions, améliorer vos relations et construire un plan de progression personnel sur 30 jours."
+        },
+        {
+          "type": "p",
+          "text": "Format : livre numérique PDF, 130 pages, téléchargement après achat, lisible sur téléphone, tablette et ordinateur. Auteur : BIBI."
+        },
+        {
+          "type": "p",
+          "text": "Vous n’avez pas nécessairement besoin de travailler davantage. Vous devez apprendre à mieux orienter vos efforts, à mieux comprendre les autres et à prendre des décisions plus intelligentes."
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/3r99mc4yfi",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "soul-tired",
+      "title": "SOUL-TIRED",
+      "shortTitle": "Soul-Tired",
+      "subtitle": "For the Woman Who Gives Everything and Gets Nothing Back",
+      "language": "en",
+      "category": "love",
+      "featured": true,
+      "selarCode": "d17nl9o650",
+      "selarUrl": "https://selar.com/d17nl9o650",
+      "cover": "/covers/soul-tired.webp",
+      "coverWidth": 900,
+      "coverHeight": 900,
+      "priceDisplay": "$3.76",
+      "compareAtDisplay": "$7.53",
+      "format": "103-page premium PDF",
+      "pages": 103,
+      "cardBlurb": "For the woman who gives everything and gets nothing back.",
+      "whoItsFor": [
+        "You are always the strong one, and you're tired of it.",
+        "You say yes when you want to say no, then feel resentful.",
+        "You feel guilty spending money or time on yourself.",
+        "Family money requests keep coming, and you don't know how to say \"not this time.\"",
+        "You give and give in love, and wonder why you feel so alone."
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Be honest with yourself for the next two minutes."
+        },
+        {
+          "type": "p",
+          "text": "You are the one people call. You remember every birthday. You send the transfer before anyone finishes asking. You stay calm in every crisis and say \"Don't worry, I'll handle it.\" Everyone calls you strong."
+        },
+        {
+          "type": "p",
+          "text": "But at 2 a.m., you know the truth. You're tired. Not dramatic tired. Soul-tired. Everyone you love has your number, but when last did anyone ask how you are?"
+        },
+        {
+          "type": "p",
+          "text": "Maybe there's a man who only calls when he needs something. Maybe your family sees you as the one who must always provide. Maybe your friend never asks about your week."
+        },
+        {
+          "type": "p",
+          "text": "You are not weak, and you are not selfish. You were taught that love means giving until there is nothing left, and that needing anything yourself is selfish. That lesson is wrong, and it is costing you your peace, your money and your rest."
+        },
+        {
+          "type": "p",
+          "text": "SOUL-TIRED is written like a caring older brother who loves you but won't lie to you. It won't ask you to become cold or stop helping people. It shows you how to keep your generous heart and keep something for yourself."
+        },
+        {
+          "type": "h",
+          "text": "What's inside"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Chapter 1: Soul-Tired. Name the exhaustion you can't explain, and do The Energy Audit.",
+            "Chapter 2: How You Became Everyone's Strong One. The roots of over-giving and people-pleasing.",
+            "Chapter 3: The Lies You Tell Yourself to Stay. Beliefs like \"If I don't help, I'm selfish\" and \"He'll change\", plus The Six-Month Evidence List.",
+            "Chapter 4: Love vs. Self-Abandonment. Helping vs. enabling, family and money, and The Resentment Map.",
+            "Chapter 5: Boundaries Without Guilt. A five-step framework and exact scripts for partners, parents, siblings, extended family, friends, colleagues, managers, people who keep borrowing money, and people who ignore a first no.",
+            "Chapter 6: Choosing Yourself Daily. Five small habits, the pause before the automatic yes, and The 20-Minute Rule.",
+            "Chapter 7: The Woman You're Becoming. A closing letter to you, and Your Promise Page.",
+            "The Soul-Tired Workbook: 8 practical worksheets, including the Emotional Energy Audit, the Resentment Map, the Personal Boundary Planner, the Money and Giving Boundary Worksheet and the Seven-Day Self-Priority Challenge."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "SOUL-TIRED by BIBI: 103 pages, 7 chapters and an 8-worksheet workbook, delivered instantly as a PDF for your phone, tablet or laptop."
+        },
+        {
+          "type": "p",
+          "text": "Soul-Tired is a book of reflection, encouragement and practical guidance. It is not a substitute for professional mental-health care."
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/d17nl9o650",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "hes-not-confused",
+      "title": "HE'S NOT CONFUSED",
+      "shortTitle": "He's Not Confused",
+      "subtitle": "How to Read a Man's Intentions, Stop Wasting Your Years, and Choose a Man Who Chooses You",
+      "language": "en",
+      "category": "love",
+      "featured": true,
+      "selarCode": "95863dp37v",
+      "selarUrl": "https://selar.com/95863dp37v",
+      "cover": "/covers/hes-not-confused.webp",
+      "coverWidth": 900,
+      "coverHeight": 900,
+      "priceDisplay": "$3.76",
+      "compareAtDisplay": "$7.53",
+      "format": "Premium 104-page edition, instant download",
+      "pages": 104,
+      "cardBlurb": "He's not confused. He's choosing. And once you see it clearly, you can choose too.",
+      "whoItsFor": [
+        "Women in Nigeria, across Africa and around the world who are ready to stop wasting their years."
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "He said he's not ready. He said he's confused. He said he needs time. Months later, you're still waiting, still explaining his behaviour to your friends, and still wondering what you did wrong."
+        },
+        {
+          "type": "p",
+          "text": "Here's the truth most people won't tell you: he's not confused. He's choosing. And once you see it clearly, you can choose too."
+        },
+        {
+          "type": "p",
+          "text": "HE'S NOT CONFUSED is written like a caring older brother who loves you enough to tell you the truth. It won't teach you to hate men, play games or chase anyone. It will teach you to read a man's intentions from his actions, protect your years, and recognise the man who is truly ready to choose you."
+        },
+        {
+          "type": "h",
+          "text": "Inside this premium 104-page edition, you'll learn"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Why a man who wants you makes it clear, and what \"I'm not ready\" usually really means",
+            "Why we stay in situations that are draining us, and how to stop",
+            "The Three C's (Consistency, Communication and Cost) for reading any man's intentions",
+            "The Daylight Test that shows whether you're a priority or a secret",
+            "The difference between standards and wishes, and how to set your Decision Date",
+            "Ready-to-use conversation scripts for asking the hard questions early without sounding desperate",
+            "How to walk away with your dignity, and what being truly chosen looks like"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Plus a 5-part workbook: My Non-Negotiables, the 90-Day Intentions Tracker, the Red Flag / Green Flag Checklist, the Conversation Scripts Sheet, and My Promise to My Future Self. The worksheets can be filled in on a computer or printed."
+        },
+        {
+          "type": "p",
+          "text": "Real stories. Honest advice. Practical tools."
+        },
+        {
+          "type": "p",
+          "text": "This book is for education and encouragement. It is not a substitute for professional counselling or therapy. Instant download after purchase."
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/95863dp37v",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "worth-their-time",
+      "title": "Worth Their Time",
+      "shortTitle": "Worth Their Time",
+      "subtitle": "How to Build Real Relationships With Successful People When You Have Nothing to Offer but Yourself",
+      "language": "en",
+      "category": "work",
+      "featured": false,
+      "selarCode": "eo7078a09f",
+      "selarUrl": "https://selar.com/eo7078a09f",
+      "cover": "/covers/worth-their-time.webp",
+      "coverWidth": 900,
+      "coverHeight": 1436,
+      "priceDisplay": "$3.76",
+      "format": "58-page PDF, instant download",
+      "pages": 58,
+      "cardBlurb": "You have more to offer a successful person than you think.",
+      "whoItsFor": [
+        "Students, graduates, young professionals, entrepreneurs and anyone building a career in Nigeria."
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Ever felt you had nothing to offer a successful person? This guide shows you that you have more than you think, and how to turn it into real, respectful relationships."
+        },
+        {
+          "type": "h",
+          "text": "Inside you will learn"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Ten kinds of value anyone can give, without money or connections",
+            "How to approach successful people with respect, not desperation",
+            "How to start conversations at events, on LinkedIn, by email and on WhatsApp",
+            "Ready-to-use message templates and scripts",
+            "How to follow up and keep relationships alive",
+            "How to set boundaries and spot red flags and scams",
+            "A 30-day action plan, relationship tracker and exercises"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Format: 58-page PDF, easy to read on phone, tablet or laptop. Instant download."
+        },
+        {
+          "type": "p",
+          "text": "This book is for education and personal development. Results are not guaranteed."
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/eo7078a09f",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "not-the-family-atm",
+      "title": "Not the Family ATM",
+      "shortTitle": "Not the Family ATM",
+      "subtitle": "How to Set Money Boundaries With Relatives Without Starting a War",
+      "language": "en",
+      "category": "money",
+      "featured": false,
+      "selarCode": "915591r719",
+      "selarUrl": "https://selar.com/915591r719",
+      "cover": "/covers/not-the-family-atm.webp",
+      "coverWidth": 900,
+      "coverHeight": 900,
+      "priceDisplay": "$3.61",
+      "format": "Premium PDF ebook, 34 pages, instant download",
+      "pages": 34,
+      "cardBlurb": "You can be generous, loving, and still have something left at the end of the month.",
+      "whoItsFor": [
+        "Salary earners, business owners and freelancers",
+        "First-generation breadwinners and anyone dealing with \"black tax\"",
+        "Children supporting parents and siblings",
+        "Couples trying to agree on boundaries with both families"
+      ],
+      "body": [
+        {
+          "type": "h",
+          "text": "What's inside"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Why family money pressure feels so heavy, and the signs you've become the \"Family ATM\"",
+            "How to deal with guilt, including the line between generosity and being limitless",
+            "How to plan your giving before anyone asks, so you're no longer deciding under pressure",
+            "Smarter ways to help: gift, not loan; pay the bill, not the person; fixed monthly support",
+            "12 word-for-word scripts you can adapt, including for months when you simply can't, repeat loans that were never paid back, parents who expect you to cover everything, siblings, uncles, aunties and cousins, ceremonies, \"you're rich\" comments and requests made in public, and requests to \"borrow\" from your business",
+            "How to handle gossip, silence and \"you have changed\" after you set a boundary",
+            "Special situations: being the only earner, supporting ageing parents, irregular income, running a business, married couples with two families, and large requests",
+            "How to build your own emergency fund while still giving",
+            "A 30-day reset plan with weekly checklists"
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Ready-to-use toolkit"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Family-Support Budget Worksheet",
+            "Financial Priority Worksheet",
+            "Family Financial-Boundaries Checklist",
+            "Emergency Decision Framework (when should the answer be yes?)",
+            "Family Loan Agreement template",
+            "Family Giving Tracker",
+            "Quick Phrases page and a short glossary"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Format: Premium PDF ebook, 34 pages, designed to read comfortably on your phone, tablet or laptop. Instant download."
+        },
+        {
+          "type": "p",
+          "text": "This book is for general education and personal development. It is not financial, legal or mental health advice. All names and examples are fictional."
+        },
+        {
+          "type": "p",
+          "text": "You can be generous. You can be loving. And you can still be the one who has something left at the end of the month."
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/915591r719",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "your-first-100k",
+      "title": "Your First ₦100K",
+      "shortTitle": "Your First ₦100K",
+      "subtitle": "The Nigerian Beginner's Guide to Making Money with Your Phone",
+      "language": "en",
+      "category": "money",
+      "featured": false,
+      "selarCode": "1mz3636043",
+      "selarUrl": "https://selar.com/1mz3636043",
+      "cover": "/covers/your-first-100k.webp",
+      "coverWidth": 900,
+      "coverHeight": 900,
+      "priceDisplay": "$3",
+      "format": "51-page practical guide, instant download",
+      "pages": 51,
+      "cardBlurb": "A beginner-friendly guide to turning phone skills into a first paid service.",
+      "whoItsFor": [
+        "Students looking for ways to earn while studying",
+        "Unemployed graduates who want to start earning",
+        "Nigerians with smartphones but no clear income plan",
+        "Beginners without formal work experience",
+        "People interested in freelancing and digital services",
+        "Small business owners who want to understand simple digital services",
+        "Anyone looking to build an additional source of income without immediately investing heavily"
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "You don't need a laptop, expensive equipment or years of work experience to start earning from useful skills."
+        },
+        {
+          "type": "p",
+          "text": "Many Nigerians want to earn extra money but don't know where to begin. Some have no work experience, others have no capital to start a traditional business, and many believe they need expensive equipment, thousands of followers or special connections before anyone will pay them."
+        },
+        {
+          "type": "p",
+          "text": "Your First ₦100K was created to help you take a practical first step. This beginner-friendly guide shows you how to identify simple services people may pay for, develop your skills using affordable tools, find potential customers and turn what you can do into a clear service people can buy."
+        },
+        {
+          "type": "h",
+          "text": "What you will learn"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Identify everyday problems people and small businesses may pay you to solve",
+            "Choose one phone-friendly service you can start learning",
+            "Explore graphic design, short-form video editing, social media assistance, writing support, virtual assistance and WhatsApp Business support",
+            "Learn and practise without wasting money on expensive courses",
+            "Turn your ability into a clear service offer customers can understand",
+            "Create professional samples even when you have never had a paying client",
+            "Build a simple portfolio using your smartphone",
+            "Find potential customers through WhatsApp, Instagram, Facebook and your existing network",
+            "Write professional messages to introduce your services and approach potential clients",
+            "Set your prices, agree on payment terms and protect yourself from common problems",
+            "Deliver quality work, build trust and encourage repeat business"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The guide also includes a 30-day action plan, a practice log, a first-service offer worksheet, customer prospect tracking, income and expense tracking, ready-to-adapt customer messages, a simple project agreement template, and a beginner's checklist with scam warning signs."
+        },
+        {
+          "type": "p",
+          "text": "Important: ₦100,000 is an income target, not a guaranteed result. Your earnings and timeline will depend on your skills, effort, pricing, customer demand and other factors."
+        },
+        {
+          "type": "p",
+          "text": "By BIBI | Bibi Digitals"
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/1mz3636043",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "no-experience-get-hired",
+      "title": "NO EXPERIENCE? GET HIRED!",
+      "shortTitle": "No Experience? Get Hired!",
+      "subtitle": "The Nigerian Beginner's Practical Career & Job Search Guide",
+      "language": "en",
+      "category": "work",
+      "featured": false,
+      "selarCode": "0o71009m00",
+      "selarUrl": "https://selar.com/0o71009m00",
+      "cover": "/covers/no-experience-get-hired.webp",
+      "coverWidth": 900,
+      "coverHeight": 900,
+      "priceDisplay": "$3.76",
+      "format": "Downloadable PDF ebook",
+      "cardBlurb": "A practical guide for Nigerian beginners who are tired of \"years of experience required.\"",
+      "whoItsFor": [
+        "Fresh graduates",
+        "University graduates and undergraduates",
+        "OND and HND holders",
+        "SSCE and WAEC certificate holders",
+        "NYSC members and recent corps members",
+        "First-time job seekers",
+        "People with little or no formal work experience",
+        "Nigerians changing careers",
+        "People with informal work, freelance or small-business experience who need help presenting it professionally"
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Are you looking for a job but struggling because you have little or no work experience? Have you completed your education, obtained your certificate or finished NYSC, but still find it difficult to secure employment?"
+        },
+        {
+          "type": "p",
+          "text": "NO EXPERIENCE? GET HIRED! is a practical career-development guide created to help Nigerian beginners understand how to become more employable, present their abilities professionally and approach the job market with greater confidence."
+        },
+        {
+          "type": "p",
+          "text": "This ebook shows you how to turn your existing skills, education, personal projects, volunteering, informal work and other experiences into credible evidence of your abilities."
+        },
+        {
+          "type": "h",
+          "text": "What you will learn"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "How to approach the Nigerian job market as a beginner",
+            "How to identify and communicate your transferable skills",
+            "How to gain practical experience without waiting for a formal job",
+            "How to use volunteering, internships, apprenticeships and personal projects to build experience",
+            "How to create a professional CV even when you have never held a formal job",
+            "How to present your educational qualifications and informal work experience effectively",
+            "How to write professional job application emails and cover letters",
+            "How to find legitimate job opportunities in Nigeria",
+            "How to identify suspicious job advertisements and avoid recruitment scams",
+            "How to prepare for telephone, virtual and physical interviews",
+            "How to answer common entry-level interview questions",
+            "How to communicate professionally with recruiters",
+            "How to follow up on job applications appropriately",
+            "How to prepare for your first working day"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Practical bonuses include a beginner-friendly CV structure, sample CVs, application and cover letter templates, a recruiter follow-up message, an interview checklist, a job application tracker, and a recruitment scam protection checklist."
+        },
+        {
+          "type": "p",
+          "text": "This book provides practical career guidance and does not guarantee employment or a job offer. Author: BIBI."
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/0o71009m00",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "japa-to-canada-2027",
+      "title": "JAPA TO CANADA 2027",
+      "shortTitle": "Japa to Canada 2027",
+      "subtitle": "The No-Agent Guide to Relocating from Nigeria",
+      "language": "en",
+      "category": "life",
+      "featured": false,
+      "selarCode": "75v927710p",
+      "selarUrl": "https://selar.com/75v927710p",
+      "cover": "/covers/japa-to-canada-2027.webp",
+      "coverWidth": 900,
+      "coverHeight": 900,
+      "priceDisplay": "$5.64",
+      "compareAtDisplay": "$6.02",
+      "format": "Digital ebook",
+      "cardBlurb": "A practical starting point for Nigerians who want to understand the Canadian relocation process themselves.",
+      "whoItsFor": [
+        "Nigerians planning to relocate to Canada in 2027",
+        "Individuals exploring independent immigration options",
+        "Students considering Canadian education",
+        "Couples and families planning to relocate together",
+        "Workers searching for legitimate Canadian employment",
+        "Nigerians who want to understand the immigration process before spending money on an agent"
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Planning to relocate to Canada in 2027 but don't know where to start? You don't necessarily need an expensive relocation agent to understand the process. You need the right information, reliable resources and a practical plan."
+        },
+        {
+          "type": "p",
+          "text": "JAPA TO CANADA 2027 was created to make that process easier to understand. This practical guide breaks down Canadian immigration pathways and explains how Nigerians can research, prepare and submit applications themselves using official Canadian government resources."
+        },
+        {
+          "type": "h",
+          "text": "What the guide covers"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Canadian immigration pathways, including temporary resident visas, study permits, work permits, Express Entry, Provincial Nominee Programs, family sponsorship and regional opportunities",
+            "Relocating through education: study permits, eligible institutions, tuition, proof of funds, and post-graduation work permit eligibility",
+            "Relocating through employment: legitimate employers, LMIA, job search, CV preparation, and suspicious job offers",
+            "Relocating with family: couples, spouse and dependent eligibility, children, and document preparation",
+            "Practical application preparation: documents from Nigeria, online applications, biometrics, medicals, fees, and official IRCC resources",
+            "Financial planning: relocation expenses, proof of funds, tuition, accommodation and settlement budgets"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Immigration requirements, eligibility criteria, fees and policies can change. Always verify current requirements on the official Immigration, Refugees and Citizenship Canada (IRCC) website before applying. This guide does not guarantee a visa, job offer or permanent residence."
+        },
+        {
+          "type": "p",
+          "text": "Author: BIBI"
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/75v927710p",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    },
+    {
+      "slug": "never-cook-boring-food-again",
+      "title": "NEVER COOK BORING FOOD AGAIN",
+      "shortTitle": "Never Cook Boring Food Again",
+      "subtitle": "50 Fresh Nigerian Meals to Make Him Rush Home",
+      "language": "en",
+      "category": "life",
+      "featured": false,
+      "selarCode": "3l3c923160",
+      "selarUrl": "https://selar.com/3l3c923160",
+      "cover": "/covers/never-cook-boring-food-again.webp",
+      "coverWidth": 900,
+      "coverHeight": 900,
+      "priceDisplay": "$3",
+      "format": "Downloadable cookbook",
+      "cardBlurb": "50 Nigerian meal ideas for everyday cooking that feels less repetitive.",
+      "whoItsFor": [
+        "Married women who want to keep their family meals exciting",
+        "Newlyweds learning to prepare delicious home-cooked meals",
+        "Women who want to surprise their partners with something different",
+        "Busy Nigerian women who struggle with deciding what to cook",
+        "Anyone who loves Nigerian food and wants more meal inspiration"
+      ],
+      "body": [
+        {
+          "type": "p",
+          "text": "Are you tired of cooking the same meals over and over again? Does deciding what to cook every day feel like another full-time job?"
+        },
+        {
+          "type": "p",
+          "text": "Never Cook Boring Food Again is a practical Nigerian cookbook created to help you discover delicious meal ideas, improve your cooking confidence and make ordinary home meals feel special. With 50 Nigerian meal ideas, you'll have more inspiration whenever you're wondering what to prepare for breakfast, lunch or dinner."
+        },
+        {
+          "type": "h",
+          "text": "A taste of what's inside"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Rice dishes such as party-style Nigerian Jollof Rice, Fried Rice with Liver, Ofada Rice and Ayamase, Coconut Rice and Native Jollof Rice",
+            "Nigerian soups including Egusi, Efo Riro, Okra, Ogbono, Banga, Pepper Soup and Fisherman Soup",
+            "Beans, yam and plantain meals such as Ewa Agoyin, Moi Moi, Akara, Asaro, Dodo and Beans, and Boli and Groundnut",
+            "Protein dishes including Peppered Chicken, Catfish Pepper Stew, Suya-Style Beef, Asun and Gizdodo"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The listing also promises practical ingredients commonly found in Nigerian markets, easy-to-follow cooking instructions, cooking tips, serving suggestions, and kitchen organisation and meal-planning guidance."
+        },
+        {
+          "type": "p",
+          "text": "By BIBI"
+        }
+      ],
+      "source": {
+        "store": "https://selar.com/m/habeeb-adesola1",
+        "product": "https://selar.com/3l3c923160",
+        "fetchedAt": "2026-12-30",
+        "ratingsOnSelar": 0
+      }
+    }
+  ]
+}
